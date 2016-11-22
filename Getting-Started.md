@@ -16,7 +16,7 @@ If you would like to see some sample apps, you can. Just run:
 
 ```chui -r```
 
-This will put a folder named `Chui Reference Apps` on your desktop. Inside you will find two folders: basic and jspm. Basic have four apps written with plain JavaScript, you can open them in your browser by double clicking them. The four apps in jspm require an installation and build step. This is because they are written using ECMAScript 2015 (ES6) and require Babel, JSPM and Browsersync. To run them, do the following:
+This will put a folder named `Chui Reference Apps` on your desktop. There are four reference apps: Fragranž, SFCoffee TodoMVC and Vino. Inside you will find two folders: basic and jspm. Basic have four apps written with plain JavaScript, you can open them in your browser by double clicking them. The four apps in jspm require an installation and build step. This is because they are written using ECMAScript 2015 (ES6) and require Babel, JSPM and Browsersync. To run them, do the following:
 
 ```npm i```
 
@@ -26,8 +26,18 @@ When this finishes, run:
 
 When this finishes, run:
 
-```gulp```
-
+`gulp`
 
 This will build the code and launch it in the browser with a node server instance.
+
+## Setting Up Your First Project
+
+Chui provides a number of arguments that let you set up a project quickly to get you going. The simplest project you can make is:
+
+`chui -n MyProjectName`
+
+Whatever comes after `-n` will be your projects name. After running this command you will find a folder with that name on your desktop. Inside will be the themes, JavaScript and index.html that form the core of your app. It includes a basic view rendering some stock data. This uses the iOS theme by default. To make a project for Android, just include the correct flag: 
+
+`chui -n MyProject -o android`
+
 

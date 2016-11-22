@@ -79,3 +79,7 @@ When that finishes, you can run
 `gulp`
 
 This will build your project and launch it in the browser. To work on your ES6 projects, open the `dev` folder. Every time you edit and save the files in that folder, `gulp` will build and reload your app in the browser. This is because the initial build command sets up watchers on the `dev` folder. The build all the files in `dev`, compiles them, combines them into one file and minifies them. The resulting file, `app.min.js` gets put into the `js` folder. You app load it from there. You only work in the dev folder and the build script outputs the result for you as a minified bundle in your app's `js` folder.
+
+###NPM
+
+To learn more about our NPM module `chui`, please visit the [NPM page](https://www.npmjs.com/package/chui).

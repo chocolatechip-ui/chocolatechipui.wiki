@@ -40,4 +40,42 @@ Whatever comes after `-n` will be your projects name. After running this command
 
 `chui -n MyProject -o android`
 
+## Other Layout Options
 
+If you know what type of app you intend to make, you can tell `chui` to set up a starter project with some widgets already working. You will of course need to modify them to fit your information architecture. There are four three types of projects you can create:
+
+`chui -n MyProject -t navigation`
+
+`chui -n MyProject -t slideout`
+
+`chui -n MyProject -t tabbar`
+
+You can add the `-o android` flag to the above to get the Android version:
+
+`chui -n MyProject -t navigation -o android`
+
+## Stepping Up To ES6
+
+If you are already comfortable using ES6 and would like to take advantage of ES6 modules for organizing  your project, you can have `chui` set up your project for that. Just use the `-j` flag with your command:
+
+`chui -n MyProject -t navigation -j`
+
+`chui -n MyProject -t slideout -j`
+
+`chui -n MyProject -t tabbar -j`
+
+And of course you can add the `-o android` flag to the above for the Android version.
+
+Once you've create a new project for ES6, open your terminal and cd to the folder. Then run:
+
+`npm i`
+
+When that finishes, run:
+
+`jspm I`
+
+When that finishes, you can run
+
+`gulp`
+
+This will build your project and launch it in the browser. To work on your ES6 projects, open the `dev` folder. Every time you edit and save the files in that folder, `gulp` will build and reload your app in the browser. This is because the initial build command sets up watchers on the `dev` folder. The build all the files in `dev`, compiles them, combines them into one file and minifies them. The resulting file, `app.min.js` gets put into the `js` folder. You app load it from there. You only work in the dev folder and the build script outputs the result for you as a minified bundle in your app's `js` folder.

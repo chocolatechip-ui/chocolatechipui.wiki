@@ -1,0 +1,33 @@
+## NPM
+
+To get started, no need to download this repository. Instead you will use our NPM module `chui`. To install it, open your terminal and run:
+
+```npm i -g chui```
+
+If you are on macOS or Linux, you may need to run NPM with the `sudo` command since this gets install in your systems internal directories.
+
+Once this is install, you can begin using it. Probably the first thing you want to do is get all the examples so you can see what ChocolateChip-UI has to offer. Just run:
+
+```chui -e```
+
+This will put a folder call `Chui Examples` on your desktop. Inside you will find lots of examples of layouts, them customization and widgets. These are all double clickable to launch in your browser. All the examples use the iOS theme by default. But you can change the to the Android theme by opening them in a text editor and changing the stylesheet link from `chui-ios.min.css` to `chui-android.min.css`.
+
+If you would like to see some sample apps, you can. Just run:
+
+```chui -r```
+
+This will put a folder named `Chui Reference Apps` on your desktop. Inside you will find two folders: basic and jspm. Basic have four apps written with plain JavaScript, you can open them in your browser by double clicking them. The four apps in jspm require an installation and build step. This is because they are written using ECMAScript 2015 (ES6) and require Babel, JSPM and Browsersync. To run them, do the following:
+
+```npm i```
+
+When this finishes, run:
+
+```jspm i```
+
+When this finishes, run:
+
+```gulp```
+
+
+This will build the code and launch it in the browser with a node server instance.
+

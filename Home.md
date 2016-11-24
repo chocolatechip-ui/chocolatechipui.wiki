@@ -5,4 +5,4 @@ ChocolateChip-UI has come a long way. At version 4 it gain lots of new and power
 To learn more about views, please read the [documentation for views](https://chocolatechip-ui.github.io/v4/docs/views/views-intro.html). You can also read the [documentation for models](https://chocolatechip-ui.github.io/v4/docs/models/models-intro.html)
 
 ### New Features
-To see all the features that ChocolateChip-UI offers, please visit [features page](https://chocolatechip-ui.github.io/v4/features.html).
+To see all the features that ChocolateChip-UI offers, please visit the [features page](https://chocolatechip-ui.github.io/v4/features.html).
